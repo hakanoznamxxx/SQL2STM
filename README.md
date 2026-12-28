@@ -2,7 +2,7 @@
 
 **SQL2STM | Intelligent Workflow** — AI-Powered Engineer project.
 
-A local prototype prepared for a public repository for data warehouse analysts, data engineers and solution architects. Analyze Oracle SELECT SQL, trace physical source columns, document transformations and relevant joins, and download a standardized STM Excel. The aim is to reduce manual documentation effort while preserving analyst review; it is not a SQL executor or a substitute for validation against source-system metadata.
+A local prototype published in a public repository for data warehouse analysts, data engineers and solution architects. Analyze Oracle SELECT SQL, trace physical source columns, document transformations and relevant joins, and download a standardized STM Excel. The aim is to reduce manual documentation effort while preserving analyst review; it is not a SQL executor or a substitute for validation against source-system metadata.
 
 ## Quick start
 
@@ -96,7 +96,7 @@ See [demo/SQL2STM_Demo.mp4](demo/SQL2STM_Demo.mp4). The 75-second Full HD demo i
 - Oracle SELECT subset, no SQL execution or DDL/DML. No full dialect coverage or arbitrary SQL compiler. UNION/set operators, standalone SELECT *, missing computed aliases, and duplicate target names are explicitly rejected.
 - Physical column existence/type and ambiguous unqualified references cannot be reliably verified without a schema/catalog. Ambiguity is flagged; unresolved values must be reviewed. Complex Oracle constructs, quoted identifiers, legacy outer joins, correlated joins and nested/recursive cases outside the tested subset require analyst review.
 - Excel displays a finite row height; very long SQL/rules are stored intact within Excel's cell length limit, and may require opening the cell to see all text.
-- The reported live LLM metrics represent the recorded execution. Independent cloud golden-fixture scoring is available through the evaluation harness and is separate from these metrics. No credentials are included. HTTP/API and JS syntax checks, plus Chromium UI smoke tests for the combined example and an Excel download passed. The included demo shows an actual successful LLM invocation recorded by the user, with the application-reported metrics and Excel output; these metrics are not independent accuracy scores. Public GitHub publishing requires an authorized repository destination. Until a public URL is verified, the source archive is the release candidate, not a published GitHub repository.
+- The reported live LLM metrics represent the recorded execution. Independent cloud golden-fixture scoring is available through the evaluation harness and is separate from these metrics. No credentials are included. HTTP/API and JS syntax checks, plus Chromium UI smoke tests for the combined example and an Excel download passed. The included demo shows an actual successful LLM invocation recorded by the user, with the application-reported metrics and Excel output; these metrics are not independent accuracy scores. The project is published at [hakanoznamxxx/SQL2STM](https://github.com/hakanoznamxxx/SQL2STM). The public repository provides the application, source code, documentation, evaluation fixtures and demo; it is not a hosted application.
 - Production hardening (auth, concurrency, data governance, tenant isolation, provider retention policy, external deployment) is outside this local prototype.
 
 ## Technical references

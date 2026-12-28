@@ -117,3 +117,9 @@ LLM: API anahtarı ortam değişkenlerinden alınan yapılandırılabilir bulut 
 - README.md güncel mimari, kurulum, kurs konuları, otomatik test sonuçları, bağımsız offline referans skorları ve canlı AI koşusunun raporlanan süreleriyle tamamlandı. INTENT.md amaç, kapsam ve başarı hedefleriyle sınırlandırıldı; AGENTS.md yayın ve güvenlik kontrolü talimatlarıyla güncellendi.
 - Ürün kodu, bağımlılıklar, test fixture'ları ve nihai demo videosu değiştirilmedi. Açık GitHub deposu, yayın erişimi ve depo hedefi belli olduğunda oluşturulacak/yayınlanacak; form teslimi ve depo URL doğrulaması henüz tamamlanmadı.
 - Teslim paketi kontrolü: dokuz Python dosyasının sözdizimi ve JavaScript kontrolü başarılı; mevcut 27 dosyalı arşiv içeriğiyle kıyaslamada yalnızca dört belge değişti. Sentetik örnekler ve referans Excel (31 satır ve 8 mapping başlığı) incelendi, bilinen API/kişisel erişim anahtarı desenleri için tarandı; .env, .venv ve cache dosyaları arşiv dışında. Bu kontrol kapsamlı bir güvenlik denetimi değildir.
+
+## 28.12.2026 — GitHub yayını
+
+- Herkese açık depo: https://github.com/hakanoznamxxx/SQL2STM. Ana dal `main`; uygulama kaynakları, dört proje belgesi, örnek SQL sorguları, değerlendirme sonuçları, otomatik testler, referans Excel ve gerçek AI koşusundan hazırlanan demo yayımlandı.
+- İlk yayın commit'i `3c2bf003a7017557364e99b5977c25ec860a49d2` için 27 dosyanın Git blob SHA değerleri ve boyutları teslim arşiviyle birebir eşleşti. Yayın durumunu yansıtmak üzere README ve PROGRESS güncellendi; işlevsel kaynaklar ve demo değişmedi.
+- Bağımsız canlı model referans değerlendirmesi ile başvuru formu gönderimi bu yayından ayrı adımlardır.
