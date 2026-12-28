@@ -1,6 +1,6 @@
 <a name="turkce"></a>
 
-# SQL2STM — Akıllı Source-to-Target Mapping Üreticisi
+# SQL2STM — SQL to Source-to-Target Mapping
 
 **Türkçe** | [English](#english)
 
