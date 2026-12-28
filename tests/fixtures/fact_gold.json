@@ -1,0 +1,12 @@
+[
+ {"target":"CUSTOMER_ID","sources":[["ODS","CUSTOMER","CUSTOMER_ID"]],"joins":["CUSTOMER"],"rules":["Direct Mapping","GROUP BY","HAVING"]},
+ {"target":"MONTH_START_DATE","sources":[["ODS","ACCOUNT_TRANSACTION","TRANSACTION_DATE"]],"joins":[],"rules":["TRUNC","TRANSACTION_DATE","'MONTH'","GROUP BY","HAVING"]},
+ {"target":"TOTAL_AMOUNT","sources":[["ODS","ACCOUNT_TRANSACTION","AMOUNT"]],"joins":["CUSTOMER","EXCHANGE_RATE"],"rules":["SUM","AMOUNT","GROUP BY","HAVING"]},
+ {"target":"TRANSACTION_COUNT","sources":[["ODS","ACCOUNT_TRANSACTION","*"],["ODS","CUSTOMER","*"],["ODS","EXCHANGE_RATE","*"]],"joins":["CUSTOMER","EXCHANGE_RATE"],"rules":["COUNT(*)","GROUP BY","HAVING"]},
+ {"target":"AVG_AMOUNT","sources":[["ODS","ACCOUNT_TRANSACTION","AMOUNT"]],"joins":["CUSTOMER","EXCHANGE_RATE"],"rules":["AVG","AMOUNT","GROUP BY","HAVING"]},
+ {"target":"ACCOUNT_COUNT","sources":[["ODS","ACCOUNT_TRANSACTION","ACCOUNT_ID"]],"joins":["CUSTOMER","EXCHANGE_RATE"],"rules":["COUNT(DISTINCT","ACCOUNT_ID","GROUP BY","HAVING"]},
+ {"target":"MIN_AMOUNT","sources":[["ODS","ACCOUNT_TRANSACTION","AMOUNT"]],"joins":["CUSTOMER","EXCHANGE_RATE"],"rules":["MIN","AMOUNT","GROUP BY","HAVING"]},
+ {"target":"MAX_AMOUNT","sources":[["ODS","ACCOUNT_TRANSACTION","AMOUNT"]],"joins":["CUSTOMER","EXCHANGE_RATE"],"rules":["MAX","AMOUNT","GROUP BY","HAVING"]},
+ {"target":"CREDIT_AMOUNT","sources":[["ODS","ACCOUNT_TRANSACTION","DIRECTION"],["ODS","ACCOUNT_TRANSACTION","AMOUNT"]],"joins":["CUSTOMER","EXCHANGE_RATE"],"rules":["SUM","CASE","'CREDIT'","AMOUNT","ELSE 0","GROUP BY","HAVING"]},
+ {"target":"TOTAL_BASE_AMOUNT","sources":[["ODS","ACCOUNT_TRANSACTION","AMOUNT"],["ODS","EXCHANGE_RATE","EXCHANGE_RATE"]],"joins":["CUSTOMER","EXCHANGE_RATE"],"rules":["SUM","AMOUNT * X.EXCHANGE_RATE","GROUP BY","HAVING"]}
+]

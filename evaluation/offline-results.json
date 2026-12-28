@@ -1,0 +1,104 @@
+{
+  "evaluation_mode": "offline",
+  "cases": [
+    {
+      "scenario": "customer",
+      "mode": "offline",
+      "llm_used": false,
+      "expected_rows": 31,
+      "actual_rows": 31,
+      "scores": {
+        "target": {
+          "correct": 31,
+          "total": 31,
+          "percent": 100.0
+        },
+        "source": {
+          "correct": 31,
+          "total": 31,
+          "percent": 100.0
+        },
+        "join": {
+          "correct": 31,
+          "total": 31,
+          "percent": 100.0
+        },
+        "transformation": {
+          "correct": 31,
+          "total": 31,
+          "percent": 100.0
+        }
+      },
+      "format_ok": true,
+      "failures": [],
+      "trace": [
+        {
+          "stage": "SQL analyzer",
+          "status": "ok",
+          "ms": 51
+        },
+        {
+          "stage": "LLM agents",
+          "status": "skipped (offline)",
+          "ms": 0
+        },
+        {
+          "stage": "Output validation",
+          "status": "ok",
+          "ms": 1
+        }
+      ],
+      "agreement": null
+    },
+    {
+      "scenario": "fact",
+      "mode": "offline",
+      "llm_used": false,
+      "expected_rows": 10,
+      "actual_rows": 10,
+      "scores": {
+        "target": {
+          "correct": 10,
+          "total": 10,
+          "percent": 100.0
+        },
+        "source": {
+          "correct": 10,
+          "total": 10,
+          "percent": 100.0
+        },
+        "join": {
+          "correct": 10,
+          "total": 10,
+          "percent": 100.0
+        },
+        "transformation": {
+          "correct": 10,
+          "total": 10,
+          "percent": 100.0
+        }
+      },
+      "format_ok": true,
+      "failures": [],
+      "trace": [
+        {
+          "stage": "SQL analyzer",
+          "status": "ok",
+          "ms": 8
+        },
+        {
+          "stage": "LLM agents",
+          "status": "skipped (offline)",
+          "ms": 0
+        },
+        {
+          "stage": "Output validation",
+          "status": "ok",
+          "ms": 0
+        }
+      ],
+      "agreement": null
+    }
+  ],
+  "method": "Target position, physical source sets, exact normalized joins, customer AST + CTE invariants, fact rule checks. Coverage is fixture-specific, not general correctness."
+}
